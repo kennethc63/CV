@@ -5,11 +5,11 @@
 #show: rendercv.with(
   name: "Kenneth Cao",
   footer: context { [#emph[Kenneth Cao -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in October 2026] ],
+  top-note: [ #emph[Last updated in December 2026] ],
   locale-catalog-language: "en",
   page-size: "a4",
   page-top-margin: 0.7in,
-  page-bottom-margin: 0.7in,
+  page-bottom-margin: 0.6in,
   page-left-margin: 0.7in,
   page-right-margin: 0.7in,
   page-show-footer: false,
@@ -208,6 +208,66 @@ Final-year Computer Science student at the University of Bath with hands-on expe
     Developed physics systems and collision detection mechanics for BoomBall Extreme in Unity and C\#, ensuring responsive gameplay across various object interactions. Showcased at EGX London 2024 and Protoplay.
   ],
 )
+#regular-entry(
+  [
+    #strong[ ]
+  ],
+  [
+  ],
+  // main-column-second-row: [
+  //   Developed a Chrome extension for a hackathon that uses AI to let users virtually “try on” clothes found online by generating a 3D model based on their body measurements or uploaded images. My role focused on integrating the Stable-Diffusion-webgui API to apply clothing to the 3D models.
+
+  // ],
+)
+
+== Awards and Honours
+
+#regular-entry(
+  [
+    #strong[Ranked 1st for Competitive Programming at the University of Bath]
+  ],
+  [
+  ],
+  main-column-second-row: [
+  - Achieved 1st Place for the University of Bath at UK & Ireland Programming Contest (UKIEPC)
+  - Achieved 63rd out of 136 teams at Northwestern Europe Regional Contest
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[First Place Winner at Physics Society Hackathon 2025]
+  ],
+  [
+  ],
+  // main-column-second-row: [
+  //   Developed a Chrome extension for a hackathon that uses AI to let users virtually “try on” clothes found online by generating a 3D model based on their body measurements or uploaded images. My role focused on integrating the Stable-Diffusion-webgui API to apply clothing to the 3D models.
+
+  // ],
+)
+
+#regular-entry(
+  [
+    #strong[Best Use of AI Winner at Bath Hack 2024]
+  ],
+  [
+  ],
+  // main-column-second-row: [
+  //   Developed a Chrome extension for a hackathon that uses AI to let users virtually “try on” clothes found online by generating a 3D model based on their body measurements or uploaded images. My role focused on integrating the Stable-Diffusion-webgui API to apply clothing to the 3D models.
+
+  // ],
+)
+
+#regular-entry(
+  [
+    #strong[First Place Winner at Physics Society Hackathon 2024]
+  ],
+  [
+  ],
+  // main-column-second-row: [
+  //   Analyzed black hole data to investigate differences between BALs and regular quasars. Processed datasets using Haskell and generated Python visualizations to identify correlations between redshift, mass, and luminescence of regular quasars and BALs.
+  // ],
+)
 
 == Projects
 
@@ -243,28 +303,6 @@ Final-year Computer Science student at the University of Bath with hands-on expe
   ],
 )
 
-#regular-entry(
-  [
-    #strong[Best Use of AI Winner at Bath Hack 2024]
-  ],
-  [
-  ],
-  main-column-second-row: [
-    Developed a Chrome extension for a hackathon that uses AI to let users virtually “try on” clothes found online by generating a 3D model based on their body measurements or uploaded images. My role focused on integrating the Stable-Diffusion-webgui API to apply clothing to the 3D models.
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[First Place Winner at Physics Society Hackathon 2024]
-  ],
-  [
-  ],
-  main-column-second-row: [
-    Analyzed black hole data to investigate differences between BALs and regular quasars. Processed datasets using Haskell and generated Python visualizations to identify correlations between redshift, mass, and luminescence of regular quasars and BALs.
-  ],
-)
 
 #regular-entry(
   [
